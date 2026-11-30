@@ -6,23 +6,23 @@ class KubectlShadewright < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pkalin/shadewright/releases/download/v0.3.1/kubectl-shadewright_0.3.1_darwin_arm64.tar.gz"
-      sha256 "2741882be442a0861535b8bf331b7f705de571a8aba4350b49da9b86c68cd09d"
+      url "https://github.com/pkalin/shadewright/releases/download/v0.7.0/kubectl-shadewright_0.7.0_darwin_arm64.tar.gz"
+      sha256 "6d89b736ffcbff62c84187524cd29e27e93c6ceb1f85e4397666e6303184c7eb"
     end
     on_intel do
-      url "https://github.com/pkalin/shadewright/releases/download/v0.3.1/kubectl-shadewright_0.3.1_darwin_amd64.tar.gz"
-      sha256 "2f98e2b4347450820b5f6c146a9bbf9ea2b23425b7cfbe6dd8b5634805127081"
+      url "https://github.com/pkalin/shadewright/releases/download/v0.7.0/kubectl-shadewright_0.7.0_darwin_amd64.tar.gz"
+      sha256 "5a76598cd5f64311d7fb60bbdfa3c8429ad2c9558011afc5e9fd654960bbd7c6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pkalin/shadewright/releases/download/v0.3.1/kubectl-shadewright_0.3.1_linux_arm64.tar.gz"
-      sha256 "197fd90ad1175f9da6fb611759072bbcb9ba87f92bfff47be635ef7525a3673d"
+      url "https://github.com/pkalin/shadewright/releases/download/v0.7.0/kubectl-shadewright_0.7.0_linux_arm64.tar.gz"
+      sha256 "95839596f441b6a3cfe79a7df7db9935d011fcaf87ab77f8c101d21e7844f10f"
     end
     on_intel do
-      url "https://github.com/pkalin/shadewright/releases/download/v0.3.1/kubectl-shadewright_0.3.1_linux_amd64.tar.gz"
-      sha256 "be1bf786b2d6d40f34c739d52e00319aaa8d956e263fe88e16ac797d6b848a60"
+      url "https://github.com/pkalin/shadewright/releases/download/v0.7.0/kubectl-shadewright_0.7.0_linux_amd64.tar.gz"
+      sha256 "a89e381e16f71e4287d3137d63a5ec5a2c765db88da7e45bbf47934d47c14037"
     end
   end
 
